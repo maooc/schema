@@ -1,0 +1,1 @@
+# This file is now empty. JSON Schema generation functionality has been moved to _schema_core.py
